@@ -3,7 +3,7 @@
 [![skills.sh](https://skills.sh/b/DCP-Bench/DCP-Skills)](https://skills.sh/DCP-Bench/DCP-skills)
 [![Checks](https://github.com/DCP-Bench/DCP-Skills/actions/workflows/checks.yml/badge.svg)](https://github.com/DCP-Bench/DCP-Skills/actions/workflows/checks.yml)
 <!-- badges:start -->
-[![solvers: 32](https://img.shields.io/badge/solvers-32-blue)](#catalog) [![paradigms: 8](https://img.shields.io/badge/paradigms-8-blue)](#catalog) [![languages: 11](https://img.shields.io/badge/languages-11-blue)](#catalog) [![updated: 2026-11-24](https://img.shields.io/badge/updated-2026--11--24-blue)](skills.lock.json)
+[![solvers: 32](https://img.shields.io/badge/solvers-32-blue)](#catalog) [![paradigms: 8](https://img.shields.io/badge/paradigms-8-blue)](#catalog) [![languages: 11](https://img.shields.io/badge/languages-11-blue)](#catalog) [![updated: 2026-11-27](https://img.shields.io/badge/updated-2026--11--27-blue)](skills.lock.json)
 <!-- badges:end -->
 
 A collection of general purpose [agent skills](https://agentskills.io) for constraint (optimisation) solvers. 
@@ -64,7 +64,7 @@ Report problems with a skill, and propose changes to one, in [DCP-Rosetta](https
 | [`dcp-maxicp`](skills/dcp-maxicp/) | java | MaxiCP, a constraint programming solver from UCLouvain with integer and Boolean variables, global constraints, interval variables for scheduling, depth-first search, optimisation and solution enumeration, used from Java (org.maxicp:maxicp) through its raw API. | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/8356c30bf653991ea7a1321454340cd17bdd5a92/solvers/maxicp/skills/dcp-maxicp) |
 | [`dcp-minizinc`](skills/dcp-minizinc/) | minizinc | MiniZinc constraint modelling language solved by the Gecode constraint solver, from the command line or the minizinc-python API (package minizinc). | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/e7a2371c9fa6c5590474cb198549d9341e4af5a3/solvers/minizinc/skills/dcp-minizinc) |
 | [`dcp-ortools-cp-sat`](skills/dcp-ortools-cp-sat/) | cpp, python | OR-Tools CP-SAT, Google's constraint programming and integer optimisation solver (propagation with clause learning), used from C++ (CpModelBuilder) or Python (ortools.sat.python.cp_model). | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/bb380bb388e3e772ccb50b8535b76f29bbb6e6bf/solvers/ortools_cp_sat/skills/dcp-ortools-cp-sat) |
-| [`dcp-picat`](skills/dcp-picat/) | picat | Picat, a logic-based language whose constraint modules cp and sat solve finite-domain and SAT-encoded problems. | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/5e0a025d5bc28887b51bb4ec486de722f045c7e3/solvers/picat/skills/dcp-picat) |
+| [`dcp-picat`](skills/dcp-picat/) | picat | Picat, a logic-based language whose constraint modules cp and sat solve finite-domain and SAT-encoded problems. | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/24432e5a78dd9d90cd65394d8f8b19cbe9216cd0/solvers/picat/skills/dcp-picat) |
 | [`dcp-pumpkin`](skills/dcp-pumpkin/) | rust | Pumpkin, a constraint solver written in Rust (crate pumpkin-solver 0.5.0) with lazy clause generation, integer and Boolean variables, linear and global constraints, and proven optimisation. | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/b41240bbcc285b7e6ce8fb548e99b179a1789fce/solvers/pumpkin/skills/dcp-pumpkin) |
 | [`dcp-pycsp3`](skills/dcp-pycsp3/) | python | PyCSP3 is a Python library (pip package and import pycsp3) that compiles constraint models to XCSP3; the ACE solver ships inside the wheel as a Java jar and solves them. | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/270dc4f8473eef8eb5326969c50d7330ba872a19/solvers/pycsp3/skills/dcp-pycsp3) |
 
@@ -113,7 +113,7 @@ Report problems with a skill, and propose changes to one, in [DCP-Rosetta](https
 
 | Skill | Interfaces | What it covers | Source |
 | --- | --- | --- | --- |
-| [`dcp-hermax`](skills/dcp-hermax/) | python | hermax is a MaxSAT modelling library (hermax.model.Model over PySAT) with Boolean and integer variables, native linear, pseudo-Boolean, table and scheduling constraints, a minimised objective compiled to weighted soft clauses, and solution enumeration. | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/809ab6ddf1f34d17c2f21f5849b7f281d72d419a/solvers/hermax/skills/dcp-hermax) |
+| [`dcp-hermax`](skills/dcp-hermax/) | python | hermax is a MaxSAT modelling library (hermax.model.Model over PySAT) with Boolean and integer variables, native linear, pseudo-Boolean, table and scheduling constraints, a minimised objective compiled to weighted soft clauses, and solution enumeration. | [DCP-Rosetta](https://github.com/DCP-Bench/DCP-Rosetta/tree/24432e5a78dd9d90cd65394d8f8b19cbe9216cd0/solvers/hermax/skills/dcp-hermax) |
 
 ### Pseudo-Boolean (PB)
 

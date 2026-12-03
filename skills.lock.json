@@ -79,9 +79,9 @@
       "source": "dcp-rosetta"
     },
     "dcp-hermax": {
-      "commit": "809ab6ddf1f34d17c2f21f5849b7f281d72d419a",
-      "commit_date": "2026-11-05",
-      "digest": "sha256:355db201e2d1f150265d3ed73286992a80cd09fb0b52c55c58eca26352bbf439",
+      "commit": "24432e5a78dd9d90cd65394d8f8b19cbe9216cd0",
+      "commit_date": "2026-11-27",
+      "digest": "sha256:db96d512810f85bb2c8143f73eb698cd8f81f922b68324502fe781155d745f40",
       "path": "solvers/hermax/skills/dcp-hermax",
       "source": "dcp-rosetta"
     },
@@ -156,9 +156,9 @@
       "source": "dcp-rosetta"
     },
     "dcp-picat": {
-      "commit": "5e0a025d5bc28887b51bb4ec486de722f045c7e3",
-      "commit_date": "2026-11-13",
-      "digest": "sha256:41028380f825d23c328a3b2d20d55900832f24eb923fc632f415f6f498c3c9f5",
+      "commit": "24432e5a78dd9d90cd65394d8f8b19cbe9216cd0",
+      "commit_date": "2026-11-27",
+      "digest": "sha256:f839722f5003c319290b5ce867889a6287922ff5c57ae2e94c46b4130926fa5e",
       "path": "solvers/picat/skills/dcp-picat",
       "source": "dcp-rosetta"
     },
@@ -228,7 +228,7 @@
   },
   "sources": {
     "dcp-rosetta": {
-      "commit": "a4df771a2a8b78b1cae4ee2dc1b2b6095d96b787",
+      "commit": "24432e5a78dd9d90cd65394d8f8b19cbe9216cd0",
       "ref": "main",
       "repo": "DCP-Bench/DCP-Rosetta"
     }
